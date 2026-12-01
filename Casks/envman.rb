@@ -2,9 +2,9 @@
 cask "envman" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.1.0"
-  sha256 arm:   "ebc4a8ee4cc241b86df618de929f440bd91e1e4f3f9dcc0390de6efba144984f",
-         intel: "8df49a33439a085ed211d2527bff3f8a2c633817c43fa7eace0d2e92d2d562f3"
+  version "0.1.1"
+  sha256 arm:   "08b6811c5905fd62be8e1e7e4f0da34186daf425209c857bd14a0e58bbf3fc5a",
+         intel: "c527e03247179e6b5d8dd9fba8a6c8c5851a17b011b263c22beb9dd6cc96edb7"
 
   url "https://github.com/GregorLohaus/envman/releases/download/v#{version}/envman_#{version}_darwin_#{arch}.tar.gz"
   name "envman"
